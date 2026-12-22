@@ -1,0 +1,7 @@
+.env
+store.db*
+secret.key
+__pycache__/
+venv/
+.venv/
+.railway/

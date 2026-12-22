@@ -1,0 +1,14 @@
+[Unit]
+Description=Cashback code store bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=codebot
+WorkingDirectory=/opt/codebot
+ExecStart=/opt/codebot/venv/bin/python main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -79,3 +79,9 @@ report a bad code and refund it. Set the real price afterwards.
 `.env`, `secret.key` (created on first start, encrypts Razorpay secrets) and
 `store.db` (all codes, orders and wallets). /owner > Export sends a database
 backup; save `secret.key` separately or sellers must re-enter their keys.
+
+## Run on Railway
+1. In the service's Variables, set `BOT_TOKEN` (from @BotFather).
+2. Attach a volume to the service (any mount path, for example `/data`). Without it,
+   every redeploy erases codes, orders, wallets and `secret.key`.
+3. Keep one replica. Telegram allows only one running copy of the bot.
